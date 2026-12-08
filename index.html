@@ -26,7 +26,9 @@
     .mark i:nth-child(2) { background: #4daba1; }
     .mark i:nth-child(3) { background: #d5f4cf; }
     main { padding-block: clamp(2rem, 5vw, 4.2rem) 2.5rem; }
-    .intro { margin-bottom: 1.65rem; }
+    .intro { margin-bottom: 1.65rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .manual-link { display: inline-flex; align-items: center; justify-content: center; min-height: 2.8rem; padding: .5rem 1.2rem; color: var(--green); border: 1px solid var(--green); border-radius: .4rem; font-weight: 700; text-decoration: none; }
+    .manual-link:hover { background: #e3eee7; }
     h1 { font-size: clamp(2rem, 4.7vw, 3.15rem); line-height: 1.22; letter-spacing: -.045em; }
     .meta { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .7rem; color: #476461; font-size: .98rem; }
     .meta span + span { border-inline-start: 1px solid #acbfba; padding-inline-start: 1rem; }
@@ -39,7 +41,7 @@
     .download { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; padding-top: 1.4rem; margin-top: auto; }
     .action { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 2.8rem; padding: .55rem 1.05rem; border-radius: .4rem; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; }
     .action:hover { background: #0a413e; }
-    .action:focus-visible, summary:focus-visible { outline: 3px solid #914c12; outline-offset: 4px; }
+    .action:focus-visible, .manual-link:focus-visible, summary:focus-visible { outline: 3px solid #914c12; outline-offset: 4px; }
     .down { font-family: system-ui, sans-serif; }
     .size { color: #506661; font-size: .88rem; font-variant-numeric: tabular-nums; }
     .activation { margin-top: 1.3rem; padding: 1.15rem 1.3rem; border-left: 3px solid #7eac99; border-radius: 0 .45rem .45rem 0; background: #e8f0e9; }
@@ -67,8 +69,11 @@
   </header>
   <main class="shell">
     <div class="intro">
-      <h1>模擬器下載</h1>
-      <p class="meta"><span>版本 <strong>1.0.167</strong></span><span>Windows x64</span></p>
+      <div>
+        <h1>模擬器下載</h1>
+        <p class="meta"><span>版本 <strong>1.0.167</strong></span><span>Windows x64</span></p>
+      </div>
+      <a class="manual-link" href="manual-1.0.167.html">操作手冊</a>
     </div>
     <section class="choices" aria-label="選擇下載版本">
       <article>
