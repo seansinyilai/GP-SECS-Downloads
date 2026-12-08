@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#103d42">
+  <meta name="description" content="下載 GP-SECS 模擬器 1.0.167 Windows x64 安裝版或可攜版，並查看首次啟用方式。">
+  <title>模擬器下載 · GP-SECS</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Geist", "Microsoft JhengHei UI", "Microsoft JhengHei", system-ui, sans-serif;
+      color: #183334;
+      background: #f4f6f3;
+      line-height: 1.65;
+      --green: #115452;
+      --line: #cddad3;
+    }
+    * { box-sizing: border-box; }
+    body, h1, h2, p, dl, dd { margin: 0; }
+    .shell { width: min(100% - 3rem, 57rem); margin-inline: auto; }
+    header { background: #103d42; color: #fff; }
+    .mast { display: flex; align-items: center; gap: .7rem; padding-block: 1.15rem; font-weight: 750; letter-spacing: .05em; }
+    .mark { display: grid; grid-template-columns: repeat(2, .48rem); gap: .16rem; transform: skewY(-12deg); }
+    .mark i { height: .48rem; background: #9ae7bc; }
+    .mark i:nth-child(2) { background: #4daba1; }
+    .mark i:nth-child(3) { background: #d5f4cf; }
+    main { padding-block: clamp(2rem, 5vw, 4.2rem) 2.5rem; }
+    .intro { margin-bottom: 1.65rem; }
+    h1 { font-size: clamp(2rem, 4.7vw, 3.15rem); line-height: 1.22; letter-spacing: -.045em; }
+    .meta { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .7rem; color: #476461; font-size: .98rem; }
+    .meta span + span { border-inline-start: 1px solid #acbfba; padding-inline-start: 1rem; }
+    .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    article { background: #fff; padding: clamp(1.2rem, 3.2vw, 1.9rem); border: 1px solid var(--line); border-radius: .8rem; display: flex; flex-direction: column; align-items: flex-start; }
+    .file-type { display: inline-block; border: 1px solid #b7d3c9; border-radius: .3rem; line-height: 1.45; padding: .15rem .45rem; background: #edf6ef; color: #235a49; font: 650 .77rem/1.45 "IBM Plex Mono", Consolas, monospace; letter-spacing: .06em; }
+    .zip { background: #eef3fa; color: #395271; border-color: #c4d2e0; }
+    article h2 { font-size: 1.55rem; letter-spacing: -.035em; margin: .8rem 0 .4rem; }
+    article p { color: #465e5b; }
+    .download { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem 1rem; padding-top: 1.4rem; margin-top: auto; }
+    .action { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 2.8rem; padding: .55rem 1.05rem; border-radius: .4rem; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; }
+    .action:hover { background: #0a413e; }
+    .action:focus-visible, summary:focus-visible { outline: 3px solid #914c12; outline-offset: 4px; }
+    .down { font-family: system-ui, sans-serif; }
+    .size { color: #506661; font-size: .88rem; font-variant-numeric: tabular-nums; }
+    .activation { margin-top: 1.3rem; padding: 1.15rem 1.3rem; border-left: 3px solid #7eac99; border-radius: 0 .45rem .45rem 0; background: #e8f0e9; }
+    .activation h2 { font-size: 1.04rem; margin-bottom: .25rem; }
+    .activation p { color: #334e48; }
+    details { margin-top: 1.5rem; border-block: 1px solid var(--line); }
+    summary { padding: .85rem 0; cursor: pointer; color: var(--green); font-weight: 650; }
+    dt { font-size: .88rem; font-weight: 650; overflow-wrap: anywhere; }
+    dd { margin: .15rem 0 .8rem; }
+    code { font: .83rem/1.65 "IBM Plex Mono", Consolas, monospace; overflow-wrap: anywhere; }
+    @media (max-width: 40rem) {
+      .shell { width: min(100% - 2rem, 57rem); }
+      .choices { grid-template-columns: 1fr; }
+      .intro { margin-bottom: 1.2rem; }
+      article h2 { margin-top: .5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="shell mast">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span>GP-SECS</span>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>模擬器下載</h1>
+      <p class="meta"><span>版本 <strong>1.0.167</strong></span><span>Windows x64</span></p>
+    </div>
+    <section class="choices" aria-label="選擇下載版本">
+      <article>
+        <span class="file-type" aria-hidden="true">MSI</span>
+        <h2>安裝版</h2>
+        <p>使用 Windows 安裝精靈部署。電腦須具備 .NET 8 Windows Desktop Runtime（x64）。</p>
+        <div class="download">
+          <a class="action" href="https://github.com/seansinyilai/GP-SECS-Downloads/releases/download/v1.0.167/GP-SECS-1.0.167-win-x64.msi"><span class="down" aria-hidden="true">↓</span>下載安裝版 MSI</a>
+          <span class="size">11.0 MB</span>
+        </div>
+      </article>
+      <article>
+        <span class="file-type zip" aria-hidden="true">ZIP</span>
+        <h2>可攜版</h2>
+        <p>內含 .NET 10 執行環境。將 ZIP 解壓縮到可寫入的資料夾，再開啟 GP-SECS-Portable.exe。</p>
+        <div class="download">
+          <a class="action" href="https://github.com/seansinyilai/GP-SECS-Downloads/releases/download/v1.0.167/GP-SECS-Portable-1.0.167-win-x64.zip"><span class="down" aria-hidden="true">↓</span>下載可攜版 ZIP</a>
+          <span class="size">74.1 MB</span>
+        </div>
+      </article>
+    </section>
+    <section class="activation">
+      <h2>首次啟用</h2>
+      <p>在要使用模擬器的電腦上開啟程式，按「複製識別碼」並傳給授權管理者。收到授權碼後貼回啟用畫面，或匯入授權檔，再按「啟用並開啟」。</p>
+    </section>
+    <details>
+      <summary>核對檔案 SHA-256</summary>
+      <dl>
+        <dt>GP-SECS-1.0.167-win-x64.msi</dt>
+        <dd><code>EAECC42699FB73C780F05219B59F1DD1043F97963A1E97F4D1436F1D2EC23C23</code></dd>
+        <dt>GP-SECS-Portable-1.0.167-win-x64.zip</dt>
+        <dd><code>0CA41430EC2587DD33D7D7F534DEF31ABBB50709BA92D8373CD37B43CE6BD4FC</code></dd>
+      </dl>
+    </details>
+  </main>
+</body>
+</html>
